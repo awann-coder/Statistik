@@ -1,0 +1,144 @@
+No,Kabupaten_Kota,Jenis_Tenaga_Medis,Jumlah_Puskesmas_X,Jumlah_Personel_Medis_Y
+1,Banggai Kepulauan,Dokter,14,58
+2,Banggai Kepulauan,Perawat,14,419
+3,Banggai Kepulauan,Bidan,14,345
+4,Banggai Kepulauan,Farmasi,14,33
+5,Banggai Kepulauan,Ahli_Gizi,14,44
+6,Banggai Kepulauan,Kesehatan_Masyarakat,14,150
+7,Banggai Kepulauan,Kesehatan_Lingkungan,14,31
+8,Banggai Kepulauan,Keterapian_Fisik,14,8
+9,Banggai Kepulauan,Keteknisan_Medis,14,37
+10,Banggai Kepulauan,Teknik_Biomedika,14,9
+11,Banggai Kepulauan,Kesehatan_Tradisional,14,0
+12,Banggai,Dokter,27,212
+13,Banggai,Perawat,27,999
+14,Banggai,Bidan,27,879
+15,Banggai,Farmasi,27,75
+16,Banggai,Ahli_Gizi,27,95
+17,Banggai,Kesehatan_Masyarakat,27,284
+18,Banggai,Kesehatan_Lingkungan,27,80
+19,Banggai,Keterapian_Fisik,27,21
+20,Banggai,Keteknisan_Medis,27,41
+21,Banggai,Teknik_Biomedika,27,16
+22,Banggai,Kesehatan_Tradisional,27,0
+23,Morowali,Dokter,12,179
+24,Morowali,Perawat,12,737
+25,Morowali,Bidan,12,608
+26,Morowali,Farmasi,12,107
+27,Morowali,Ahli_Gizi,12,47
+28,Morowali,Kesehatan_Masyarakat,12,172
+29,Morowali,Kesehatan_Lingkungan,12,34
+30,Morowali,Keterapian_Fisik,12,10
+31,Morowali,Keteknisan_Medis,12,41
+32,Morowali,Teknik_Biomedika,12,36
+33,Morowali,Kesehatan_Tradisional,12,0
+34,Poso,Dokter,24,106
+35,Poso,Perawat,24,711
+36,Poso,Bidan,24,500
+37,Poso,Farmasi,24,90
+38,Poso,Ahli_Gizi,24,62
+39,Poso,Kesehatan_Masyarakat,24,231
+40,Poso,Kesehatan_Lingkungan,24,42
+41,Poso,Keterapian_Fisik,24,3
+42,Poso,Keteknisan_Medis,24,33
+43,Poso,Teknik_Biomedika,24,9
+44,Poso,Kesehatan_Tradisional,24,0
+45,Donggala,Dokter,18,98
+46,Donggala,Perawat,18,488
+47,Donggala,Bidan,18,527
+48,Donggala,Farmasi,18,72
+49,Donggala,Ahli_Gizi,18,52
+50,Donggala,Kesehatan_Masyarakat,18,216
+51,Donggala,Kesehatan_Lingkungan,18,86
+52,Donggala,Keterapian_Fisik,18,2
+53,Donggala,Keteknisan_Medis,18,25
+54,Donggala,Teknik_Biomedika,18,6
+55,Donggala,Kesehatan_Tradisional,18,0
+56,Tolitoli,Dokter,16,98
+57,Tolitoli,Perawat,16,852
+58,Tolitoli,Bidan,16,515
+59,Tolitoli,Farmasi,16,78
+60,Tolitoli,Ahli_Gizi,16,40
+61,Tolitoli,Kesehatan_Masyarakat,16,221
+62,Tolitoli,Kesehatan_Lingkungan,16,39
+63,Tolitoli,Keterapian_Fisik,16,7
+64,Tolitoli,Keteknisan_Medis,16,22
+65,Tolitoli,Teknik_Biomedika,16,11
+66,Tolitoli,Kesehatan_Tradisional,16,0
+67,Buol,Dokter,14,71
+68,Buol,Perawat,14,518
+69,Buol,Bidan,14,384
+70,Buol,Farmasi,14,75
+71,Buol,Ahli_Gizi,14,36
+72,Buol,Kesehatan_Masyarakat,14,239
+73,Buol,Kesehatan_Lingkungan,14,42
+74,Buol,Keterapian_Fisik,14,6
+75,Buol,Keteknisan_Medis,14,18
+76,Buol,Teknik_Biomedika,14,9
+77,Buol,Kesehatan_Tradisional,14,0
+78,Parigi Moutong,Dokter,24,137
+79,Parigi Moutong,Perawat,24,749
+80,Parigi Moutong,Bidan,24,774
+81,Parigi Moutong,Farmasi,24,107
+82,Parigi Moutong,Ahli_Gizi,24,65
+83,Parigi Moutong,Kesehatan_Masyarakat,24,242
+84,Parigi Moutong,Kesehatan_Lingkungan,24,56
+85,Parigi Moutong,Keterapian_Fisik,24,6
+86,Parigi Moutong,Keteknisan_Medis,24,43
+87,Parigi Moutong,Teknik_Biomedika,24,15
+88,Parigi Moutong,Kesehatan_Tradisional,24,0
+89,Tojo Una-Una,Dokter,16,97
+90,Tojo Una-Una,Perawat,16,682
+91,Tojo Una-Una,Bidan,16,507
+92,Tojo Una-Una,Farmasi,16,80
+93,Tojo Una-Una,Ahli_Gizi,16,40
+94,Tojo Una-Una,Kesehatan_Masyarakat,16,211
+95,Tojo Una-Una,Kesehatan_Lingkungan,16,48
+96,Tojo Una-Una,Keterapian_Fisik,16,6
+97,Tojo Una-Una,Keteknisan_Medis,16,10
+98,Tojo Una-Una,Teknik_Biomedika,16,8
+99,Tojo Una-Una,Kesehatan_Tradisional,16,0
+100,Sigi,Dokter,19,106
+101,Sigi,Perawat,19,581
+102,Sigi,Bidan,19,560
+103,Sigi,Farmasi,19,110
+104,Sigi,Ahli_Gizi,19,70
+105,Sigi,Kesehatan_Masyarakat,19,239
+106,Sigi,Kesehatan_Lingkungan,19,82
+107,Sigi,Keterapian_Fisik,19,6
+108,Sigi,Keteknisan_Medis,19,23
+109,Sigi,Teknik_Biomedika,19,13
+110,Sigi,Kesehatan_Tradisional,19,0
+111,Banggai Laut,Dokter,10,49
+112,Banggai Laut,Perawat,10,339
+113,Banggai Laut,Bidan,10,292
+114,Banggai Laut,Farmasi,10,29
+115,Banggai Laut,Ahli_Gizi,10,34
+116,Banggai Laut,Kesehatan_Masyarakat,10,137
+117,Banggai Laut,Kesehatan_Lingkungan,10,35
+118,Banggai Laut,Keterapian_Fisik,10,3
+119,Banggai Laut,Keteknisan_Medis,10,27
+120,Banggai Laut,Teknik_Biomedika,10,8
+121,Banggai Laut,Kesehatan_Tradisional,10,0
+122,Morowali Utara,Dokter,14,114
+123,Morowali Utara,Perawat,14,614
+124,Morowali Utara,Bidan,14,545
+125,Morowali Utara,Farmasi,14,74
+126,Morowali Utara,Ahli_Gizi,14,48
+127,Morowali Utara,Kesehatan_Masyarakat,14,236
+128,Morowali Utara,Kesehatan_Lingkungan,14,46
+129,Morowali Utara,Keterapian_Fisik,14,11
+130,Morowali Utara,Keteknisan_Medis,14,39
+131,Morowali Utara,Teknik_Biomedika,14,14
+132,Morowali Utara,Kesehatan_Tradisional,14,0
+133,Kota Palu,Dokter,13,727
+134,Kota Palu,Perawat,13,2193
+135,Kota Palu,Bidan,13,831
+136,Kota Palu,Farmasi,13,167
+137,Kota Palu,Ahli_Gizi,13,117
+138,Kota Palu,Kesehatan_Masyarakat,13,331
+139,Kota Palu,Kesehatan_Lingkungan,13,131
+140,Kota Palu,Keterapian_Fisik,13,48
+141,Kota Palu,Keteknisan_Medis,13,113
+142,Kota Palu,Teknik_Biomedika,13,72
+143,Kota Palu,Kesehatan_Tradisional,13,0
